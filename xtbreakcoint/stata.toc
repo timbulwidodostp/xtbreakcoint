@@ -1,0 +1,5 @@
+0
+1
+2
+3
+p xtbreakcoint Panel cointegration test with structural breaks and cross-section dependence Use xtbreakcoint With STATA 19
